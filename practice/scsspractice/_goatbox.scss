@@ -1,0 +1,13 @@
+@use 'variables' as v;
+
+.goatbox {
+    border: 2px solid #edfa34;
+    padding: 10px;
+    margin: 10px;
+    background-color: #2345e2;
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

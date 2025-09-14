@@ -1,0 +1,8 @@
+@use 'variables' as v;
+@use 'goatbox';
+
+
+body {
+    background-color: v.$primary-color;
+    margin: 0;
+}

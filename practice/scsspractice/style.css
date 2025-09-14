@@ -1,0 +1,16 @@
+.goatbox {
+  border: 2px solid #edfa34;
+  padding: 10px;
+  margin: 10px;
+  background-color: #2345e2;
+}
+.goatbox form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body {
+  background-color: #3498db;
+  margin: 0;
+}/*# sourceMappingURL=style.css.map */
